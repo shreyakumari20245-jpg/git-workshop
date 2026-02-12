@@ -5,3 +5,7 @@ const name = "Shreya kumari";
 function getName(name){
     return name;
 }
+
+function getRoll(){
+    return "roll number" ;
+}
